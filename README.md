@@ -104,17 +104,17 @@ npm run dev
 ![Cart](screenshots/cart.png)
 
 Live demo: https://freshkart-seven.vercel.app
-Demo video: _add link_
 
 ## AI Development Experience with Code0
 
-_[Write 3–4 sentences: how you used Code0, what helped, and what you had to check or fix yourself.]_
+I used Code0 as a coding assistant while building FreshKart, mainly to draft features, understand errors and improve code structure. It helped me get a starting point faster for both React components and Express APIs. I reviewed the generated code, tested it in the application and adjusted it to fit my project.
 
 ### Tasks where I used Code0
 
-1. _[Task: what you asked, what Code0 produced, what you changed]_
-2. _[Task]_
-3. _[Task]_
+1. **User authentication:** Used Code0 to help build signup and login with bcrypt password hashing and JWT stored in HTTP-only cookies.
+2. **Shopping cart:** Used Code0 to help add, update and remove cart items and save the cart in MongoDB.
+3. **Product image upload:** Used Code0 to help upload product images from the seller dashboard using Multer and Cloudinary.
+4. **Order placement:** Used Code0 to help build Cash on Delivery checkout with the order total recalculated on the server.
 
 ## Current Limitations
 
